@@ -1,5 +1,5 @@
 ## Overview
-the `font-family` tyoe allows you to define a css variable to be used as a font family. The control generates a list of avialble fonts found in your Foundry World. This includes any additional fonts you add via the settings window. 
+The `font-family` tyoe allows you to define a css variable to be used as a font family. The control generates a list of avialble fonts found in your Foundry World. This includes any additional fonts you add via the settings window. 
 
 > If you have google fonts enabled, any google fonts you add will show up here as well.
 
