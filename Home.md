@@ -4,7 +4,7 @@ Supported Theme Options
 - [Color](https://github.com/mouse0270/lib-themer/wiki/Theme-Type:-Color)
 - [Number](https://github.com/mouse0270/lib-themer/wiki/Theme-Type:-Number)
 - [Font Family](https://github.com/mouse0270/lib-themer/wiki/Theme-Type:-Font-Family)
-- Background
+- [Background](https://github.com/mouse0270/lib-themer/wiki/Theme-Type:-Background)
 - Stylesheet
 - Message
 
