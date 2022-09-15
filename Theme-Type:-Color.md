@@ -86,6 +86,7 @@ RGB input requires either 0-255 or 0%-100%.
 This field allows you to pass in optional values for customizing your settings. These settings will automatically generate colors based off of the selected color. The metadata field for color allows setting the following values:
 
 > **-contrast** is the most readable color between black and white for the chosen color.
+
 > **-shaded** is a similar shade to the color chosen.
 
 #### variations
