@@ -1,7 +1,7 @@
 Welcome to the libThemer wiki!
 
 Supported Theme Options
-- [Color](https://github.com/mouse0270/lib-themer/wiki/Theme-Type---Color)
+- [Color](https://github.com/mouse0270/lib-themer/wiki/Theme-Type:-Color)
 - Number
 - Font Family
 - Background
