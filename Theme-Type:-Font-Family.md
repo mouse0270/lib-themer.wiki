@@ -28,7 +28,7 @@ The default value you would like this control to use.
 
 > Please note that you shouldn't use fallback fonts here, please only list the font you want the user to be able to change. If you list more than one font in this field, the dropdown may select the wrong font.
 
-#### Examples of default numbers
+#### Examples of default font families
 ```json
 "default": "Signkia"
 "default": "Modesto Condensed"
