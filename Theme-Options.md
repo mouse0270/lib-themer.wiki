@@ -9,7 +9,7 @@ A short user-friendly title that gives the user an idea of this setting. This va
 A long user-friendly description that details what this setting is used for. This value is localized.
 
 ### type
-Type is a string value that currently supports the following values, [color](), [number](), [font-family](), [background](), [stylesheet]() and [message]().
+Type is a string value that currently supports the following values, [color](https://github.com/mouse0270/lib-themer/wiki/Theme-Type:-Color), [number](), [font-family](), [background](), [stylesheet]() and [message]().
 
 ### default
 This is the default value of the setting.
