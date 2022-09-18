@@ -46,6 +46,7 @@ Sets the background image of the css property
 }
 ```
 
+***
 
 ## Example Setting
 ``` json
