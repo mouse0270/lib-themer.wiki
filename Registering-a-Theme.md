@@ -18,6 +18,7 @@ When registering a theme via an Object, please keep in mind that the `id` is a r
 ```javascript
 Hooks.once('lib-themer.Ready', async (API) => {
 	API.register({
+		"id": "dnd5e",
 		"title": "D&D 5e",
 		"requires": [
 			{
