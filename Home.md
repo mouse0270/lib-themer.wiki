@@ -10,6 +10,5 @@ Supported Theme Options
 - [Message](https://github.com/mouse0270/lib-themer/wiki/Theme-Type:-Message)
 
 Adding Support for libThemer
-- Theme File
-- Theme Object
-- Pure CSS
+- Registering a Theme
+- Pure CSS with Fallback if libThemer is not installed
