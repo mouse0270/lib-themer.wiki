@@ -45,3 +45,17 @@ Sets the background image of the css property
   "blend": "multiply"
 }
 ```
+
+
+## Example Setting
+``` json
+"--app-background-image": {
+	"name": "lib-themer.--app-background-image.name",
+	"hint": "lib-themer.--app-background-image.hint",
+	"type": "background",
+	"default": {
+		"blend": "normal",
+		"url": "url(/ui/denim075.png)"
+	}
+}
+```
