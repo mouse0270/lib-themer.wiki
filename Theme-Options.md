@@ -14,19 +14,12 @@ Type is a string value that currently supports the following values, [color](htt
 ### default
 This is the default value of the setting.
 
-### metadata
-This value contains options to customize the settings of the type. These values can be found under each type's page.
-
 ## Example Setting
 ``` json
 "--tidy-sidebar-padding-y": {
 	"name": "lib-themer.tidySidebarPaddingY.name",
 	"hint": "lib-themer.tidySidebarPaddingY.hint",
 	"type": "number",
-	"default": "16px",
-	"metadata": {
-		"min": 0,
-		"max": 24
-	}
+	"default": "16px"
 }
 ```
