@@ -26,5 +26,11 @@ This control does not contain a default value, `name` and `hint` are all the con
 
 ***
 
-### metadata
-This field type does not currently support any metadata properties
+## Example Setting
+``` json
+"cssfoundryVTTColorsWarning": {
+	"name": "lib-themer.cssfoundryVTTColorsWarning.name",
+	"hint": "lib-themer.cssfoundryVTTColorsWarning.hint",
+	"type": "message"
+}
+```
