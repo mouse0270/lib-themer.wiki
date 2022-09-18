@@ -45,8 +45,3 @@ Sets the background image of the css property
   "blend": "multiply"
 }
 ```
-
-***
-
-### metadata
-This field type does not currently support any metadata properties
