@@ -5,7 +5,8 @@ Supported Theme Options
 - [Number](https://github.com/mouse0270/lib-themer/wiki/Theme-Type:-Number)
 - [Font Family](https://github.com/mouse0270/lib-themer/wiki/Theme-Type:-Font-Family)
 - [Background](https://github.com/mouse0270/lib-themer/wiki/Theme-Type:-Background)
-- Stylesheet
+- [Files]()
+- [Choices]()
 - [Message](https://github.com/mouse0270/lib-themer/wiki/Theme-Type:-Message)
 
 Adding Support for libThemer
