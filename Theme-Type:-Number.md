@@ -48,3 +48,20 @@ This property specifies the interval between legal numbers for this control.
 
 #### suffix
 This property displays a suffix at the end of the number. If default contains a suffix, that will be assumed. If left blank than no suffix will be used
+
+***
+
+## Example Setting
+``` json
+"--sidebar-width": {
+	"name": "lib-themer.--sidebar-width.name",
+	"hint": "lib-themer.--sidebar-width.hint",
+	"type": "number",
+	"default": "300px",
+	"range": {
+		"min": 50,
+		"max": 600,
+		"step": 1
+	}
+}
+```
