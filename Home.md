@@ -11,4 +11,4 @@ Supported Theme Options
 
 Adding Support for libThemer
 - Registering a Theme
-- Pure CSS with Fallback if libThemer is not installed
+- [Adding Support for libThemer](https://github.com/mouse0270/lib-themer/wiki/Adding-Support-for-libThemer)
