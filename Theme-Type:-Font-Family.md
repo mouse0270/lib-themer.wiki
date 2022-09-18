@@ -37,5 +37,12 @@ The default value you would like this control to use.
 
 ***
 
-### metadata
-This field type does not currently support any metadata properties
+## Example Setting
+``` json
+"--font-primary": {
+	"name": "lib-themer.--font-primary.name",
+	"hint": "lib-themer.--font-primary.hint",
+	"type": "font-family",
+	"default": "Signika"
+}
+```
