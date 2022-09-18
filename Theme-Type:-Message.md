@@ -22,7 +22,7 @@ Set type to `message` to generate this control.
 ***
 
 ### default
-This control does not contain a default value, `name` and `hint` are all the content displayed to the end user via this control
+This control does not contain a default value. `name` and `hint` properties are the only content displayed to the end user via this control
 
 ***
 
