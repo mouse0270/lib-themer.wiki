@@ -14,6 +14,8 @@ Type is a string value that currently supports the following values, [color](htt
 ### default
 This is the default value of the setting.
 
+***
+
 ## Example Setting
 ``` json
 "--tidy-sidebar-padding-y": {
