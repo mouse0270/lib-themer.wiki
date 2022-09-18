@@ -110,3 +110,21 @@ This property generates a range of shaded colors based on the generated palette.
 This property when set to true will generate a range of options useful for styling a buttons `:hover` and `:active` css states. It will generate a css variable with the suffix of `-hover`, `-hover-contrast`, `-hover-outline`, `-active`, `-active-contrast` and `-active-outline`
 
 ![image](https://user-images.githubusercontent.com/564874/190426790-58e3178a-fcdf-4eab-9ef8-798514fc9f24.png)
+
+***
+
+## Example Setting
+``` json
+"--app-background": {
+	"name": "lib-themer.--app-background.name",
+	"hint": "lib-themer.--app-background.hint",
+	"type": "color",
+	"default": "#2a3132cc",
+	"colors": {
+		"variations": true
+		"palette": true
+		"shades": true
+		"buttons": true
+	}
+}
+```
